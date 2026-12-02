@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Market data and runtime logs — keep empty folders via .gitkeep
+data/**
+!data/**/
+!data/**/.gitkeep
+logs/**
+!logs/**/
+!logs/**/.gitkeep
+
+# Secrets — never commit real keys
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
